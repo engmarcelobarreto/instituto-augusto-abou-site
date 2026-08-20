@@ -9,28 +9,22 @@
   <meta name="theme-color" content="#b30000" />
   <link rel="canonical" href="https://institutoaugustoabou.org.br/" />
 
-  <!-- Open Graph -->
   <meta property="og:title" content="Instituto Augusto Abou" />
   <meta property="og:description" content="Seja um doador de medula óssea. Informação, apoio e transparência." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/img/logo.png" />
   <meta property="og:locale" content="pt_BR" />
 
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Instituto Augusto Abou" />
-  <meta name="twitter:description" content="Seja um doador de medula óssea. Informação, apoio e transparência." />
-  <meta name="twitter:image" content="assets/img/logo.png" />
-
   <link rel="icon" href="assets/img/logo.png" type="image/png" />
 
-  <!-- Bootstrap 5 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
   <link rel="stylesheet" href="assets/css/styles.css" />
 
-  <!-- Dados estruturados -->
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
@@ -46,54 +40,26 @@
       "addressCountry":"BR"
     },
     "email":"contato@institutoaugustoabou.org.br",
-    "sameAs":[
-      "https://www.instagram.com/institutoaugustoabou/"
-    ]
+    "sameAs":["https://www.instagram.com/institutoaugustoabou/"]
   }
   </script>
 </head>
 
-<body>
-  <!-- NAV -->
-  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
-    <div class="container py-2">
-      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio" aria-label="Ir para o início">
-        <img src="assets/img/logo.png" alt="Instituto Augusto Abou">
-      </a>
-
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
-        aria-controls="nav" aria-expanded="false" aria-label="Abrir menu">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div id="nav" class="collapse navbar-collapse">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1 mt-3 mt-lg-0">
-          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
-          <li class="nav-item"><a class="nav-link" href="#seja-doador">Seja Doador</a></li>
-          <li class="nav-item"><a class="nav-link" href="#apoiar">Apoiar</a></li>
-          <li class="nav-item"><a class="nav-link" href="#privacidade">Privacidade</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
-          <li class="nav-item ms-lg-2">
-            <a class="btn btn-brand btn-sm px-3" href="#apoiar"><i class="bi bi-heart-fill me-1"></i> Apoiar</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
+<body data-page="home">
+  <div data-include="nav"></div>
 
   <!-- HERO -->
-  <header id="inicio" class="hero anchor">
+  <header class="hero">
     <div class="container">
       <div class="row g-4 align-items-center">
-        <div class="col-lg-6">
+        <div class="col-lg-6 reveal">
           <div class="d-flex flex-wrap gap-2 mb-3">
             <span class="pill"><i class="bi bi-droplet-fill"></i> Doação de Medula Óssea</span>
             <span class="pill"><i class="bi bi-shield-check"></i> Transparência</span>
-            <span class="pill"><i class="bi bi-geo-alt"></i> São Paulo / SP</span>
           </div>
 
-          <h1 class="section-title display-5 mb-3">
-            Uma decisão simples pode salvar uma vida.
+          <h1 class="display-headline mb-3">
+            Uma decisão de 5 minutos pode salvar uma vida.
           </h1>
 
           <p class="lead lead-soft mb-4">
@@ -102,37 +68,21 @@
           </p>
 
           <div class="d-flex flex-wrap gap-2">
-            <a class="btn btn-brand" href="#seja-doador"><i class="bi bi-droplet-fill me-1"></i> Quero ser doador</a>
-            <a class="btn btn-ghost" href="#apoiar"><i class="bi bi-heart-fill me-1"></i> Apoiar o Instituto</a>
+            <a class="btn btn-brand" href="seja-doador.html"><i class="bi bi-droplet-fill me-1"></i> Quero ser doador</a>
+            <a class="btn btn-ghost" href="apoiar.html"><i class="bi bi-heart-fill me-1"></i> Apoiar o Instituto</a>
           </div>
 
-          <p class="mini mt-4 mb-0">
-            Este site é informativo e não substitui orientações médicas.
-          </p>
+          <p class="mini mt-4 mb-0">Este site é informativo e não substitui orientações médicas.</p>
         </div>
 
-        <div class="col-lg-6">
+        <div class="col-lg-6 reveal">
           <div class="glass p-4">
-            <h3 class="fw-black text-white mb-3" style="font-weight:900;">Por que a medula óssea importa</h3>
-            <div class="row g-3">
-              <div class="col-6">
-                <div class="glass-soft p-3 h-100 text-center">
-                  <div class="stat-num">1 em 4</div>
-                  <div class="mini">chance de achar doador compatível na própria família</div>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="glass-soft p-3 h-100 text-center">
-                  <div class="stat-num">REDOME</div>
-                  <div class="mini">registro nacional que conecta doadores e pacientes</div>
-                </div>
-              </div>
-            </div>
-            <div class="hr-soft"></div>
+            <h3 class="text-white mb-3 fw-bold">Por que isso importa</h3>
             <ul class="mini list-unstyled list-check m-0">
-              <li><i class="bi bi-check-circle-fill me-2"></i>Muitos pacientes dependem de um doador fora da família.</li>
-              <li><i class="bi bi-check-circle-fill me-2"></i>Quanto mais pessoas cadastradas, maior a chance de compatibilidade.</li>
-              <li><i class="bi bi-check-circle-fill me-2"></i>Cadastrar-se é gratuito, rápido e feito em hemocentros públicos.</li>
+              <li><i class="bi bi-check-circle-fill me-2"></i>A maioria dos pacientes <b class="text-white">não</b> encontra um doador compatível na própria família.</li>
+              <li><i class="bi bi-check-circle-fill me-2"></i>Quanto mais pessoas cadastradas no REDOME, maior a chance de encontrar compatibilidade.</li>
+              <li><i class="bi bi-check-circle-fill me-2"></i>Cadastrar-se é gratuito, leva poucos minutos e é feito em hemocentros públicos.</li>
+              <li><i class="bi bi-check-circle-fill me-2"></i>A doação em si, na maior parte dos casos, é feita por coleta de sangue — sem cirurgia.</li>
             </ul>
           </div>
         </div>
@@ -140,324 +90,62 @@
     </div>
   </header>
 
-  <!-- SOBRE -->
-  <section id="sobre" class="section anchor">
+  <!-- STAT STRIP -->
+  <section class="stat-strip">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-5">
-          <div class="glass-soft p-4 h-100">
-            <h2 class="section-title h3 mb-2">Sobre o Instituto</h2>
-            <p class="lead-soft mb-3">
-              O <b>Instituto Augusto Abou</b> atua na conscientização e apoio à causa da <b>doação de medula óssea</b>,
-              com comunicação clara, responsável e transparente.
-            </p>
-            <div class="hr-soft"></div>
-            <div class="mini">
-              Para parcerias, imprensa e outras solicitações, utilize a seção <a href="#contato">Contato</a>.
-            </div>
-          </div>
+      <div class="row g-0">
+        <div class="col-6 col-md-3 stat-item reveal">
+          <div class="stat-num">3º</div>
+          <div class="stat-label">maior banco de doadores voluntários do mundo</div>
         </div>
-
-        <div class="col-lg-7">
-          <div class="row g-3">
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-bullseye"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Missão</div>
-                    <div class="mini">Promover informação e apoio à doação de medula óssea, com responsabilidade.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-people-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Como agimos</div>
-                    <div class="mini">Campanhas de conscientização, apoio informativo e incentivo ao cadastro de novos doadores.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-chat-heart-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Comunicação</div>
-                    <div class="mini">Mensagens com consentimento, clareza e opção de descadastro a qualquer momento.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-eye-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Transparência</div>
-                    <div class="mini">CNPJ, endereço e canais oficiais acessíveis no site e no rodapé.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="col-6 col-md-3 stat-item stat-divider reveal">
+          <div class="stat-num">6M+</div>
+          <div class="stat-label">brasileiros cadastrados no REDOME</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item stat-divider reveal">
+          <div class="stat-num">65%</div>
+          <div class="stat-label">dos transplantes no Brasil usam doador do registro</div>
+        </div>
+        <div class="col-6 col-md-3 stat-item stat-divider reveal">
+          <div class="stat-num">18–35</div>
+          <div class="stat-label">anos: idade para se cadastrar como doador</div>
         </div>
       </div>
+      <p class="mini text-center mt-3 mb-0">Fonte: Ministério da Saúde / REDOME-INCA.</p>
     </div>
   </section>
 
-  <!-- SEJA DOADOR -->
-  <section id="seja-doador" class="section anchor">
+  <!-- TEASER: SEJA DOADOR -->
+  <section class="section anchor">
     <div class="container">
-      <div class="row g-4">
-        <div class="col-lg-4">
-          <div class="glass-soft p-4 h-100">
-            <h2 class="section-title h3 mb-2">Como ser doador de medula óssea</h2>
-            <p class="mini mb-0">
-              No Brasil, o cadastro de doadores é feito pelo <b class="text-white">REDOME</b> (Registro Nacional de Doadores
-              de Medula Óssea), gerido pelo Ministério da Saúde/INCA, em parceria com hemocentros de todo o país.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-lg-8">
-          <div class="row g-3">
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-1-circle-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Quem pode se cadastrar</div>
-                    <div class="mini">Pessoas de 18 a 35 anos, em boas condições de saúde, podem se inscrever no REDOME. Quem já está cadastrado permanece no registro até os 60 anos.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-2-circle-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Onde se cadastrar</div>
-                    <div class="mini">Em qualquer hemocentro público do país. É necessário apresentar documento com foto e preencher uma ficha com dados pessoais e de saúde.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-3-circle-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">O que acontece depois</div>
-                    <div class="mini">É coletada uma amostra de sangue para o exame de compatibilidade genética (HLA). Seus dados entram na base nacional, à espera de um paciente compatível.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="glass-soft p-4 h-100">
-                <div class="d-flex gap-3 align-items-start">
-                  <div class="iconbox"><i class="bi bi-4-circle-fill"></i></div>
-                  <div>
-                    <div class="fw-bold text-white mb-1">Se houver compatibilidade</div>
-                    <div class="mini">Você é contatado pelo hemocentro para exames complementares. A doação em si é feita por coleta de sangue periférico ou, em menos casos, por punção da medula — sempre com acompanhamento médico.</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass p-4 mt-3">
-            <div class="d-flex gap-3 align-items-start">
-              <div class="iconbox"><i class="bi bi-info-circle-fill"></i></div>
-              <div>
-                <div class="fw-bold text-white mb-1">Mitos e verdades</div>
-                <div class="mini">
-                  Doar medula óssea <b class="text-white">não</b> compromete sua saúde nem sua capacidade de produzir medula —
-                  o corpo se recompõe naturalmente. O procedimento é feito sob anestesia e acompanhamento médico completo.
-                  Informações detalhadas e atualizadas estão sempre disponíveis diretamente no hemocentro mais próximo de você.
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- APOIAR -->
-  <section id="apoiar" class="section anchor">
-    <div class="container">
-      <div class="row g-4 align-items-stretch">
-        <div class="col-lg-7">
-          <div class="glass p-4 h-100">
-            <h2 class="section-title h3 mb-2">Apoie o Instituto</h2>
-            <p class="lead-soft mb-4">
-              Sua contribuição ajuda a manter campanhas de conscientização e ações de incentivo ao cadastro de novos doadores.
-            </p>
-
-            <div class="row g-3">
-              <div class="col-md-6">
-                <div class="glass-soft p-4 h-100">
-                  <div class="d-flex gap-3 align-items-start">
-                    <div class="iconbox"><i class="bi bi-qr-code-scan"></i></div>
-                    <div>
-                      <div class="fw-bold text-white mb-1">PIX (CNPJ)</div>
-                      <div class="mini">Chave: <b class="text-white">36.344.060/0001-79</b></div>
-                      <div class="mini mt-1">Favorecido: <b class="text-white">Instituto Augusto Abou</b></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-4 h-100">
-                  <div class="d-flex gap-3 align-items-start">
-                    <div class="iconbox"><i class="bi bi-bank2"></i></div>
-                    <div>
-                      <div class="fw-bold text-white mb-1">Dados bancários</div>
-                      <div class="mini">Banco: <b class="text-white">Bradesco</b></div>
-                      <div class="mini">Ag.: <b class="text-white">0093</b></div>
-                      <div class="mini">C/C: <b class="text-white">33.000-0</b></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-12">
-                <div class="glass-soft p-4">
-                  <div class="d-flex gap-3 align-items-start">
-                    <div class="iconbox"><i class="bi bi-megaphone-fill"></i></div>
-                    <div>
-                      <div class="fw-bold text-white mb-1">Ajude divulgando</div>
-                      <div class="mini">Siga e compartilhe nosso <a href="https://www.instagram.com/institutoaugustoabou/" target="_blank" rel="noopener">Instagram</a> — divulgar a causa também salva vidas.</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="hr-soft"></div>
-
-            <div class="d-flex flex-wrap gap-2">
-              <a class="btn btn-brand" href="#contato"><i class="bi bi-chat-dots-fill me-1"></i> Contato institucional</a>
-              <a class="btn btn-ghost" href="#privacidade"><i class="bi bi-file-earmark-lock me-1"></i> Privacidade</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-5">
-          <div class="glass-soft p-4 h-100">
-            <h3 class="section-title h4 mb-2">Transparência</h3>
-            <p class="mini mb-3">
-              Mantemos neste site <b class="text-white">CNPJ, endereço e contato</b> visíveis e acessíveis (inclusive no rodapé),
-              facilitando validações e auditorias.
-            </p>
-            <div class="glass-soft p-3">
-              <div class="mini">
-                <b class="text-white">CNPJ:</b> 36.344.060/0001-79<br>
-                <b class="text-white">Endereço:</b> Rua Oscar Rosas Ribeiro, 182 — Jd. Almanara — Zona Norte — São Paulo/SP<br>
-                <b class="text-white">Instagram:</b> @institutoaugustoabou
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BUSINESS API -->
-  <section id="businessapi" class="section anchor">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-6">
-          <h2 class="section-title h3 mb-2">Diretrizes de comunicação (WhatsApp Business API)</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 order-lg-2 reveal">
+          <span class="eyebrow"><i class="bi bi-droplet-fill"></i> A causa</span>
+          <h2 class="section-title h2 mb-3">Como ser doador de medula óssea</h2>
           <p class="lead-soft mb-4">
-            Boas práticas de mensageria para conformidade, experiência do usuário e validações da Meta.
+            O cadastro é feito pelo REDOME em qualquer hemocentro do país: um documento com foto,
+            uma amostra de sangue e uma ficha de saúde. É gratuito e leva poucos minutos.
           </p>
-
-          <div class="glass-soft p-4 mb-3">
-            <div class="d-flex gap-3 align-items-start">
-              <div class="iconbox"><i class="bi bi-check2-square"></i></div>
-              <div>
-                <div class="fw-bold text-white mb-2">Opt-in (consentimento)</div>
-                <ul class="mini mb-0">
-                  <li>Mensagens proativas apenas para contatos que autorizaram receber comunicações.</li>
-                  <li>Registro da origem do opt-in quando aplicável (canal, data e finalidade).</li>
-                  <li>Conteúdo relevante e alinhado à causa e ao interesse do contato.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-soft p-4">
-            <div class="d-flex gap-3 align-items-start">
-              <div class="iconbox"><i class="bi bi-slash-circle"></i></div>
-              <div>
-                <div class="fw-bold text-white mb-2">Opt-out (descadastro)</div>
-                <ul class="mini mb-0">
-                  <li>Descadastro por comando: "SAIR", "PARAR", "CANCELAR" ou equivalente.</li>
-                  <li>Após opt-out, o contato não recebe mais mensagens proativas.</li>
-                  <li>Retenção mínima do registro de opt-out para evitar reenvio.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+          <a class="btn btn-brand" href="seja-doador.html">Ver o passo a passo completo <i class="bi bi-arrow-right ms-1"></i></a>
         </div>
-
-        <div class="col-lg-6">
-          <div class="glass p-4">
-            <h3 class="section-title h4 mb-3">Condutas e segurança</h3>
-
-            <div class="row g-3">
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="mini"><b class="text-white"><i class="bi bi-info-circle-fill me-2"></i>Conteúdo</b><br>
-                    Informativos, campanhas, eventos e orientações gerais.
-                  </div>
-                </div>
+        <div class="col-lg-6 order-lg-1 reveal">
+          <div class="glass-soft p-4">
+            <div class="timeline mb-0">
+              <div class="timeline-step">
+                <div class="timeline-num">1</div>
+                <div class="fw-bold text-white">Vá a um hemocentro</div>
+                <div class="mini">Com documento oficial com foto.</div>
               </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="mini"><b class="text-white"><i class="bi bi-lock-fill me-2"></i>Dados</b><br>
-                    Coletar e tratar somente o necessário para atendimento e consentimento.
-                  </div>
-                </div>
+              <div class="timeline-step">
+                <div class="timeline-num">2</div>
+                <div class="fw-bold text-white">Colete uma amostra de sangue</div>
+                <div class="mini">Para o exame de compatibilidade (HLA).</div>
               </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="mini"><b class="text-white"><i class="bi bi-exclamation-triangle-fill me-2"></i>Proibido</b><br>
-                    Spam, compra de listas, envio sem consentimento, conteúdo enganoso.
-                  </div>
-                </div>
+              <div class="timeline-step">
+                <div class="timeline-num">3</div>
+                <div class="fw-bold text-white">Entre para o REDOME</div>
+                <div class="mini">Seus dados ficam disponíveis à espera de compatibilidade.</div>
               </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="mini"><b class="text-white"><i class="bi bi-gear-fill me-2"></i>Segurança</b><br>
-                    Controles de acesso, revisão de integrações e registros (logs).
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="hr-soft"></div>
-
-            <div class="mini">
-              Dúvidas sobre mensageria e privacidade: use o canal de <a href="#contato">Contato</a>.
             </div>
           </div>
         </div>
@@ -465,141 +153,34 @@
     </div>
   </section>
 
-  <!-- PRIVACIDADE -->
-  <section id="privacidade" class="section anchor">
+  <!-- TEASER: SOBRE -->
+  <section class="section anchor">
     <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-4">
-          <div class="glass-soft p-4">
-            <h2 class="section-title h3 mb-2">Política de Privacidade</h2>
-            <p class="mini mb-0">
-              Versão objetiva para transparência e conformidade (LGPD). Para solicitações, use <a href="#contato">Contato</a>.
-            </p>
-            <div class="hr-soft"></div>
-            <div class="mini">
-              <b class="text-white">Controlador:</b> Instituto Augusto Abou<br>
-              <b class="text-white">CNPJ:</b> 36.344.060/0001-79
-            </div>
-          </div>
-        </div>
-
-        <div class="col-lg-8">
-          <div class="accordion" id="accPriv">
-            <div class="accordion-item mb-3">
-              <h2 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#priv1">
-                  1) Quais dados coletamos
-                </button>
-              </h2>
-              <div id="priv1" class="accordion-collapse collapse" data-bs-parent="#accPriv">
-                <div class="accordion-body">
-                  Coletamos dados necessários para atendimento e comunicação: nome (quando informado), telefone, e-mail (quando informado),
-                  mensagens enviadas/recebidas, data/hora, origem de consentimento (opt-in) quando aplicável e registro de descadastro (opt-out).
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item mb-3">
-              <h2 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#priv2">
-                  2) Finalidades e bases legais
-                </button>
-              </h2>
-              <div id="priv2" class="accordion-collapse collapse" data-bs-parent="#accPriv">
-                <div class="accordion-body">
-                  Finalidades: responder solicitações, enviar informações relevantes (quando houver opt-in), administrar opt-in/opt-out
-                  e cumprir obrigações legais quando aplicável. Bases legais podem incluir consentimento, legítimo interesse (com avaliação)
-                  e obrigação legal/regulatória, conforme o caso.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item mb-3">
-              <h2 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#priv3">
-                  3) Compartilhamento e operadores
-                </button>
-              </h2>
-              <div id="priv3" class="accordion-collapse collapse" data-bs-parent="#accPriv">
-                <div class="accordion-body">
-                  Podemos usar provedores de tecnologia (hospedagem, e-mail, mensageria/WhatsApp Business API) como operadores,
-                  com medidas de segurança e confidencialidade. Não comercializamos dados pessoais.
-                </div>
-              </div>
-            </div>
-
-            <div class="accordion-item">
-              <h2 class="accordion-header">
-                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#priv4">
-                  4) Direitos (LGPD) e retenção
-                </button>
-              </h2>
-              <div id="priv4" class="accordion-collapse collapse" data-bs-parent="#accPriv">
-                <div class="accordion-body">
-                  Você pode solicitar acesso, correção, exclusão quando aplicável, portabilidade e revogação de consentimento.
-                  Retemos dados pelo tempo necessário às finalidades e prazos legais. Mantemos registro mínimo de opt-out para garantir o não reenvio.
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <p class="mini mt-3 mb-0">
-            Para solicitações LGPD/Privacidade, informe "Privacidade/LGPD" no assunto na seção <a href="#contato">Contato</a>.
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 reveal">
+          <span class="eyebrow"><i class="bi bi-bullseye"></i> O instituto</span>
+          <h2 class="section-title h2 mb-3">Sobre o Instituto Augusto Abou</h2>
+          <p class="lead-soft mb-4">
+            Atuamos na conscientização e no apoio à causa da doação de medula óssea, com comunicação
+            clara, responsável e transparente — CNPJ, endereço e canais oficiais sempre visíveis.
           </p>
+          <a class="btn btn-ghost" href="sobre.html">Conhecer o Instituto <i class="bi bi-arrow-right ms-1"></i></a>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TERMOS -->
-  <section id="termos" class="section anchor">
-    <div class="container">
-      <div class="row g-4 align-items-start">
-        <div class="col-lg-4">
-          <div class="glass-soft p-4">
-            <h2 class="section-title h3 mb-2">Termos de Uso</h2>
-            <p class="mini mb-0">
-              Termos essenciais para uso do site e dos canais oficiais do Instituto.
-            </p>
-          </div>
-        </div>
-
-        <div class="col-lg-8">
-          <div class="glass p-4">
-            <div class="row g-3">
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="fw-bold text-white mb-1">1) Uso permitido</div>
-                  <div class="mini">Conteúdo informativo. Proibido uso ilícito, ofensivo, fraudulento ou que viole direitos de terceiros.</div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="fw-bold text-white mb-1">2) Comunicações</div>
-                  <div class="mini">Mensagens proativas apenas com opt-in. Descadastro disponível a qualquer momento (opt-out).</div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="fw-bold text-white mb-1">3) Propriedade</div>
-                  <div class="mini">Marcas, logos e materiais visuais não podem ser usados sem autorização, salvo permissões legais.</div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="glass-soft p-3 h-100">
-                  <div class="fw-bold text-white mb-1">4) Responsabilidade</div>
-                  <div class="mini">O Instituto não responde por indisponibilidades de terceiros e links externos. Conteúdo médico exige orientação profissional.</div>
-                </div>
+        <div class="col-lg-6 reveal">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="glass-soft p-3 h-100">
+                <div class="iconbox mb-2"><i class="bi bi-shield-lock-fill"></i></div>
+                <div class="fw-bold text-white mb-1">Privacidade</div>
+                <div class="mini">Conformidade com a LGPD em todo tratamento de dados.</div>
               </div>
             </div>
-
-            <div class="hr-soft"></div>
-
-            <div class="mini">
-              Os termos podem ser atualizados para refletir mudanças legais, operacionais ou de plataformas.
+            <div class="col-6">
+              <div class="glass-soft p-3 h-100">
+                <div class="iconbox mb-2"><i class="bi bi-eye-fill"></i></div>
+                <div class="fw-bold text-white mb-1">Transparência</div>
+                <div class="mini">Dados institucionais públicos e verificáveis.</div>
+              </div>
             </div>
           </div>
         </div>
@@ -607,162 +188,29 @@
     </div>
   </section>
 
-  <!-- CONTATO -->
-  <section id="contato" class="section anchor">
+  <!-- CTA APOIAR -->
+  <section class="section anchor">
     <div class="container">
-      <div class="row g-4 align-items-stretch">
-        <div class="col-lg-5">
-          <div class="glass-soft p-4 h-100">
-            <h2 class="section-title h3 mb-2">Contato (Oficial)</h2>
-            <p class="mini mb-4">
-              Para parcerias, imprensa, dúvidas sobre doação e solicitações LGPD.
-            </p>
-
-            <div class="glass-soft p-3 mb-3">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="iconbox"><i class="bi bi-building-fill"></i></div>
-                <div>
-                  <div class="fw-bold text-white">CNPJ</div>
-                  <div class="mini">36.344.060/0001-79</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="glass-soft p-3 mb-3">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="iconbox"><i class="bi bi-geo-alt-fill"></i></div>
-                <div>
-                  <div class="fw-bold text-white">Endereço</div>
-                  <div class="mini">Rua Oscar Rosas Ribeiro, 182 — Jd. Almanara — Zona Norte — São Paulo/SP</div>
-                </div>
-              </div>
-            </div>
-
-            <div class="glass-soft p-3">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="iconbox"><i class="bi bi-instagram"></i></div>
-                <div>
-                  <div class="fw-bold text-white">Instagram</div>
-                  <div class="mini">
-                    <a target="_blank" rel="noopener" href="https://www.instagram.com/institutoaugustoabou/">@institutoaugustoabou</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="hr-soft"></div>
-
-            <div class="mini">
-              <b class="text-white">E-mail oficial:</b><br>
-              <a href="mailto:contato@institutoaugustoabou.org.br">contato@institutoaugustoabou.org.br</a>
-            </div>
+      <div class="cta-banner reveal">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-8">
+            <h2 class="section-title h2 text-white mb-2">Apoie quem incentiva a doação</h2>
+            <p class="mini mb-0">Sua contribuição financeira ajuda a manter campanhas de conscientização e ações de incentivo ao cadastro de novos doadores.</p>
           </div>
-        </div>
-
-        <div class="col-lg-7">
-          <div class="glass p-4 h-100">
-            <h3 class="section-title h4 mb-2">Mensagem rápida</h3>
-            <p class="mini mb-4">
-              Preencha o formulário abaixo — respondemos o mais breve possível.
-            </p>
-
-            <!--
-              TODO (antes de publicar em produção): substituir "SEU_FORM_ID" por um
-              endpoint real criado gratuitamente em https://formspree.io (sem backend próprio necessário).
-            -->
-            <form id="contactForm" action="https://formspree.io/f/SEU_FORM_ID" method="POST">
-              <div class="row g-3">
-                <div class="col-md-6">
-                  <label class="form-label text-white-50" for="nome">Nome</label>
-                  <input id="nome" name="nome" class="form-control" placeholder="Seu nome" required>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="form-label text-white-50" for="email">E-mail</label>
-                  <input id="email" name="_replyto" type="email" class="form-control" placeholder="seu@email.com" required>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="form-label text-white-50" for="assunto">Assunto</label>
-                  <select id="assunto" name="assunto" class="form-select" required>
-                    <option value="" selected disabled>Selecione</option>
-                    <option>Quero ser doador</option>
-                    <option>Parceria / Institucional</option>
-                    <option>Privacidade / LGPD</option>
-                    <option>Imprensa</option>
-                    <option>Outro</option>
-                  </select>
-                </div>
-
-                <div class="col-md-6">
-                  <label class="form-label text-white-50" for="telefone">Telefone (opcional)</label>
-                  <input id="telefone" name="telefone" class="form-control" placeholder="(11) 90000-0000">
-                </div>
-
-                <div class="col-12">
-                  <label class="form-label text-white-50" for="mensagem">Mensagem</label>
-                  <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem" required></textarea>
-                </div>
-
-                <div class="col-12">
-                  <button id="formSubmitBtn" type="submit" class="btn btn-brand">
-                    <i class="bi bi-send-fill me-1"></i> Enviar mensagem
-                  </button>
-                  <div id="formStatus" class="alert mt-3" role="alert"></div>
-                </div>
-              </div>
-            </form>
+          <div class="col-lg-4 text-lg-end">
+            <a class="btn btn-ghost" href="apoiar.html"><i class="bi bi-heart-fill me-1"></i> Ver formas de apoiar</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="container">
-      <div class="row g-4">
-        <div class="col-md-4">
-          <img src="assets/img/logo.png" alt="Instituto Augusto Abou" style="height:32px;" class="mb-3">
-          <p class="mini mb-0">Informação, apoio e incentivo à doação de medula óssea.</p>
-        </div>
+  <a class="fab-support" href="apoiar.html"><i class="bi bi-heart-fill"></i> Apoiar</a>
 
-        <div class="col-md-4">
-          <h6 class="mb-3">Institucional</h6>
-          <ul class="list-unstyled mini d-flex flex-column gap-2">
-            <li><a href="#sobre">Sobre o Instituto</a></li>
-            <li><a href="#seja-doador">Seja Doador</a></li>
-            <li><a href="#apoiar">Apoiar</a></li>
-            <li><a href="#privacidade">Privacidade</a></li>
-            <li><a href="#termos">Termos de Uso</a></li>
-          </ul>
-        </div>
+  <div data-include="footer"></div>
 
-        <div class="col-md-4">
-          <h6 class="mb-3">Contato</h6>
-          <ul class="list-unstyled mini d-flex flex-column gap-2 mb-3">
-            <li><i class="bi bi-building-fill me-2"></i>CNPJ: 36.344.060/0001-79</li>
-            <li><i class="bi bi-geo-alt-fill me-2"></i>Rua Oscar Rosas Ribeiro, 182 — São Paulo/SP</li>
-            <li><a href="mailto:contato@institutoaugustoabou.org.br"><i class="bi bi-envelope-fill me-2"></i>contato@institutoaugustoabou.org.br</a></li>
-          </ul>
-          <a class="social-btn" target="_blank" rel="noopener" href="https://www.instagram.com/institutoaugustoabou/" aria-label="Instagram">
-            <i class="bi bi-instagram"></i>
-          </a>
-        </div>
-      </div>
-
-      <hr class="footer-sep my-4">
-
-      <div class="d-flex flex-wrap justify-content-between gap-2 mini">
-        <div>&copy; <span id="year"></span> Instituto Augusto Abou. Todos os direitos reservados.</div>
-        <div>CNPJ 36.344.060/0001-79</div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Bootstrap JS bundle (necessário para menu mobile e accordions) -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/include.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', function () {
+document.addEventListener('partials:loaded', function () {
   // Fecha o menu mobile ao clicar em um link
   var navCollapse = document.getElementById('nav');
   if (navCollapse) {
@@ -10,6 +10,54 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     });
   }
+});
+
+document.addEventListener('DOMContentLoaded', function () {
+  // Revela seções ao rolar a página
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && revealEls.length) {
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    revealEls.forEach(function (el) { observer.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  // Botões "copiar" (chave PIX, dados bancários)
+  document.querySelectorAll('.copy-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var value = btn.getAttribute('data-copy') || '';
+      var restore = btn.textContent;
+
+      function feedback(text) {
+        btn.textContent = text;
+        setTimeout(function () { btn.textContent = restore; }, 1800);
+      }
+
+      // execCommand é síncrono e não depende de permissão de clipboard assíncrona
+      // (mais confiável dentro do próprio gesto de clique do usuário do que a Clipboard API).
+      var textarea = document.createElement('textarea');
+      textarea.value = value;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(textarea);
+      feedback(ok ? 'Copiado!' : 'Não foi possível copiar');
+    });
+  });
 
   // Envio do formulário de contato via Formspree (sem backend próprio)
   var form = document.getElementById('contactForm');
