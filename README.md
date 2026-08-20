@@ -1,6 +1,26 @@
-# Instituto Augusto Abou — Site institucional
+# Instituto Augusto Abou — Site institucional (revisão)
 
 Site estático multi-página (HTML/CSS/JS, sem build) do Instituto Augusto Abou, dedicado à conscientização e apoio à doação de medula óssea.
+
+Este projeto é uma **revisão/correção do site antigo** (mantém a identidade visual original —
+tema escuro, vermelho, Bootstrap — só corrigindo bugs e reestruturando o conteúdo). Existe também
+uma proposta de site **construído do zero, com identidade visual nova**, no repositório irmão
+[`instituto-augusto-abou-novo`](https://github.com/engmarcelobarreto/instituto-augusto-abou-novo) —
+os dois ficam publicados em domínios provisórios separados na Hostinger para comparação.
+
+## Status atual (20/08/2026)
+
+- Conteúdo aprovado pelo usuário ("gostei"); PR aberto, ainda não mergeado na `main`:
+  https://github.com/engmarcelobarreto/instituto-augusto-abou-site/pull/1
+- Publicado para revisão em: https://teal-aardvark-493816.hostingersite.com/
+- Deploy automático (GitHub Actions → Hostinger) configurado mas **inativo**: faltam os secrets de FTP
+
+### Próximos passos
+1. Mergear o PR na `main`
+2. Configurar `FTP_SERVER` / `FTP_USERNAME` / `FTP_PASSWORD` nos secrets do repositório
+3. Criar conta no Formspree e substituir `SEU_FORM_ID` em `contato.html`
+4. Comparar com a proposta nova (`instituto-augusto-abou-novo`) e decidir qual seguir — ou migrar
+   conteúdo entre as duas
 
 ## Estrutura
 
